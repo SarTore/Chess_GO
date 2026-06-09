@@ -1,4 +1,4 @@
-# ♟ Salão de Xadrez — versão Go
+# Xadrez — versão Go
 
 Xadrez completo com IA de 10 níveis. O motor, o servidor e a interface
 estão todos dentro do programa Go — compila para um único executável.
